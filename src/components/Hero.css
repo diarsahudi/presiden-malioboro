@@ -1,0 +1,36 @@
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.label{
+    letter-spacing:4px;
+    text-transform:uppercase;
+    opacity:.7;
+}
+
+h1{
+    font-size:70px;
+    margin:20px 0;
+}
+
+h2{
+    font-size:34px;
+    font-weight:300;
+}
+
+.subtitle{
+    margin-top:30px;
+    font-size:22px;
+    line-height:1.8;
+}
